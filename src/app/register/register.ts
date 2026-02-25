@@ -39,8 +39,6 @@ import { MatChipsModule } from '@angular/material/chips';
     MatNativeDateModule,
     ReactiveFormsModule,
     FormsModule,
-
-    // extra Material components
     MatSelectModule,
     MatSlideToggleModule,
     MatSnackBarModule,
@@ -48,11 +46,9 @@ import { MatChipsModule } from '@angular/material/chips';
   ],
 })
 export class Register {
-  // Extra UI data
   countries: string[] = ['Philippines', 'Japan', 'USA', 'Canada', 'Australia'];
   skills: string[] = ['Angular', 'React', 'Node', 'UI/UX'];
 
-  // Data model (as required)
   userName: string = '';
   email: string = '';
   password: string = '';
@@ -60,8 +56,6 @@ export class Register {
   birthDate!: Date;
   address: string = '';
   angularSkillLevel: number = 5;
-
-  // new fields
   country: string = '';
   newsletter: boolean = false;
 
@@ -78,7 +72,6 @@ export class Register {
     address: new FormControl(''),
     angularSkillLevel: new FormControl(5),
 
-    // extra material fields
     country: new FormControl('', [Validators.required]),
     newsletter: new FormControl(false),
   });
