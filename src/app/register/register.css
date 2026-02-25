@@ -2,7 +2,6 @@
   display: block;
 }
 
-/* Page background + centering */
 .page {
   min-height: 100vh;
   padding: 48px 16px;
@@ -13,7 +12,6 @@
               #f7f8fb;
 }
 
-/* Card container */
 .card {
   width: min(600px, 100%);
   background: #fff;
@@ -23,7 +21,7 @@
   padding: 28px;
 }
 
-/* Header */
+
 .header h1 {
   margin: 0;
   font-size: 22px;
@@ -38,7 +36,6 @@
   font-size: 13.5px;
 }
 
-/* Form spacing */
 form {
   display: grid;
   gap: 14px;
@@ -48,7 +45,6 @@ mat-form-field {
   width: 100%;
 }
 
-/* Section blocks */
 .section {
   width: 100%;
   border: 1px solid rgba(15, 23, 42, 0.08);
@@ -72,7 +68,6 @@ mat-form-field {
   flex-wrap: wrap;
 }
 
-/* Slider row */
 .row {
   display: flex;
   align-items: center;
@@ -91,27 +86,23 @@ mat-form-field {
   color: rgba(15, 23, 42, 0.75);
 }
 
-/* Full width slider */
 .full-slider,
 mat-slider {
   width: 100%;
   display: block;
 }
 
-/* Material MDC internals (for stubborn slider width issues) */
 :host ::ng-deep .mat-mdc-slider,
 :host ::ng-deep .mdc-slider {
   width: 100%;
 }
 
-/* Chips spacing */
 :host ::ng-deep mat-chip-set {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-/* Actions */
 .actions button {
   width: 100%;
   height: 44px;
@@ -120,7 +111,7 @@ mat-slider {
   letter-spacing: 0.2px;
 }
 
-/* Submitted result card */
+
 .result {
   margin-top: 14px;
   padding: 16px;
@@ -162,7 +153,6 @@ mat-slider {
   font-size: 12.5px;
 }
 
-/* Optional premium field styling */
 :host ::ng-deep .mat-mdc-text-field-wrapper {
   border-radius: 12px;
 }
